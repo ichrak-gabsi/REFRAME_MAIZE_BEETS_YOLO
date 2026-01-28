@@ -1,0 +1,40 @@
+# ===============================
+# Data (CONFIDENTIAL – DO NOT TRACK)
+# ===============================
+data/
+data/**
+data_raw/
+data_raw/**
+
+# ===============================
+# Models & weights
+# ===============================
+model/
+model/**
+*.pt
+*.onnx
+
+# ===============================
+# Outputs / results
+# ===============================
+outputs/
+outputs/**
+
+# ===============================
+# Python / environment
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+.venv_yolo/
+.ipynb_checkpoints/
+
+# ===============================
+# OS / editor
+# ===============================
+.DS_Store
+.vscode/
+.idea/
